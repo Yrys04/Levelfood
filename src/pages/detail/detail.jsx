@@ -1,5 +1,4 @@
 import './detail.css'
-import detail from '../../img/detail.png'
 import { useState } from 'react';
 import { useParams } from 'react-router-dom'
 import { product } from '../../data'
